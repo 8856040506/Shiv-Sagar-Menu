@@ -1,11 +1,11 @@
 # Shiv Sagar Online Menu
 
-Royal green-and-gold responsive menu website with food photography beside each category heading.
+Responsive GitHub Pages website for Shiv Sagar Pure Veg Family Restaurant.
 
-## Publish on GitHub Pages
+## Publish / update on GitHub Pages
 1. Extract the ZIP file.
-2. Upload `index.html`, `README.md`, and the entire `assets` folder to the repository root.
-3. Open Settings → Pages.
-4. Choose Deploy from a branch, `main`, and `/ (root)`, then Save.
+2. Upload `index.html`, `README.md`, and the complete `assets` folder to the repository root.
+3. Commit the changes. If Pages is already enabled, it will redeploy automatically.
+4. Keep the folder name `assets` unchanged.
 
-Dish names and prices remain on one line on mobile. The Thali section displays each thali name, price and its own description individually.
+The hero now features a large food photograph above the centered restaurant title. Both contact numbers are shown on separate lines and are tap-to-call links on mobile.
