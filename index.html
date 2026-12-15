@@ -11,14 +11,14 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#f5f0df;color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
-.hero{position:relative;min-height:320px;background:linear-gradient(180deg,rgba(0,30,10,.12),rgba(0,25,8,.72)),url('assets/cover.png') center 37%/cover no-repeat;display:flex;align-items:end;justify-content:center;text-align:center;padding:26px 16px 24px}
-.hero-inner{width:min(100%,900px);color:#fff;text-shadow:0 2px 5px #000}
+.hero{position:relative;min-height:480px;background:linear-gradient(180deg,rgba(0,30,10,.12),rgba(0,25,8,.72)),url('assets/royal-hero.jpg') center 42%/cover no-repeat;display:flex;align-items:end;justify-content:center;text-align:center;padding:26px 16px 24px}
+.hero:before{content:'';position:absolute;inset:12px;border:2px solid #e9c45a;border-radius:26px;box-shadow:inset 0 0 0 5px #173d1e,inset 0 0 0 7px #d9ae3d;pointer-events:none}.hero-inner{position:relative;width:min(100%,900px);background:linear-gradient(180deg,#082b17dd,#052511f2);border:2px solid #e8bd49;border-radius:26px;padding:24px 20px;box-shadow:0 12px 40px #0008,inset 0 0 0 4px #ffffff20;color:#fff;text-shadow:0 2px 5px #000}
 .brand{font-family:Georgia,serif;font-size:clamp(40px,8vw,76px);line-height:.95;font-weight:900;letter-spacing:-2px;color:#fff;text-shadow:2px 3px 0 #064b20,0 4px 12px #000}
 .pure{display:inline-block;margin:12px 0 7px;background:var(--green);border:2px solid var(--gold);border-radius:30px;padding:7px 19px;font-size:clamp(15px,2.6vw,22px);font-weight:900;letter-spacing:1px}
 .sub{font-family:Georgia,serif;font-size:clamp(18px,3vw,27px);font-weight:bold;color:#fff4d4}
 .tagline{margin-top:10px;font-size:clamp(13px,2.3vw,18px);font-weight:800;letter-spacing:.4px}
 .hero-contact{margin-top:14px;font-size:clamp(14px,2.5vw,19px);font-weight:800}
-.topbar{position:sticky;top:0;z-index:20;background:#064b20;border-bottom:3px solid var(--gold);box-shadow:0 3px 10px #0002}
+.topbar{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,#031d10,#0a5728,#031d10);border-bottom:3px solid var(--gold);box-shadow:0 3px 10px #0002}
 .nav{display:flex;gap:8px;overflow-x:auto;padding:10px 12px;max-width:1200px;margin:auto;scrollbar-width:thin}
 .nav a{white-space:nowrap;color:#fff;text-decoration:none;font-weight:800;font-size:14px;border:1px solid #d9b64e;border-radius:22px;padding:8px 13px}
 .nav a:active,.nav a:hover{background:#f2c54c;color:#153b1d}
@@ -30,8 +30,9 @@ body{margin:0;background:#f5f0df;color:var(--ink);font-family:Arial,Helvetica,sa
 .group-title:before,.group-title:after{content:"";height:2px;background:linear-gradient(90deg,transparent,var(--gold));flex:1}
 .group-title:after{transform:scaleX(-1)}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.card{background:linear-gradient(145deg,#fffdf6,#fff4d9);border:2px solid #d99c20;border-radius:17px;overflow:hidden;box-shadow:0 4px 12px #533a121c;min-width:0}
-.card h3{margin:0;background:linear-gradient(90deg,#06451c,#0b7130,#06451c);color:#fff;border-bottom:3px solid var(--gold);padding:12px 13px;text-align:center;font:900 clamp(16px,2.4vw,22px)/1.1 Georgia,serif;text-transform:uppercase}
+.card{position:relative;background:linear-gradient(145deg,#fffdf6,#fff1cf);border:2px solid #c9962e;border-radius:17px;overflow:hidden;box-shadow:0 4px 12px #533a121c;min-width:0}
+.card h3{display:flex;align-items:center;justify-content:center;gap:12px;margin:0;background:linear-gradient(100deg,#032b13,#0b6429,#032b13);color:#fff;border-bottom:3px solid var(--gold);padding:9px 12px;text-align:center;font:900 clamp(16px,2.4vw,22px)/1.1 Georgia,serif;text-transform:uppercase}
+.card h3 img{width:54px;height:54px;object-fit:cover;border-radius:50%;border:2px solid #e9c24c;box-shadow:0 0 0 3px #17451f;flex:0 0 auto}.card h3 span{flex:1;text-align:center}
 .items{padding:7px 12px 10px}
 .item{display:flex;align-items:baseline;justify-content:space-between;gap:8px;white-space:nowrap;border-bottom:1px dotted #a99b79;padding:7px 0;min-width:0}
 .item:last-child{border-bottom:0}
@@ -39,6 +40,7 @@ body{margin:0;background:#f5f0df;color:var(--ink);font-family:Arial,Helvetica,sa
 .price{flex:0 0 auto;font-size:clamp(13px,1.6vw,18px);font-weight:900;color:#111;white-space:nowrap}
 .price:before{content:"₹"}
 .note{padding:0 12px 11px;color:#68451a;font-size:13px;font-weight:700;line-height:1.35}
+.thali-list{padding:10px 12px 13px;display:grid;gap:10px}.thali-item{background:linear-gradient(110deg,#fffdf7,#fff0cc);border:1px solid #d8ac4c;border-left:5px solid #0a5a27;border-radius:12px;padding:11px 12px;box-shadow:0 3px 8px #54370e12}.thali-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.thali-name{font:900 17px Georgia,serif;color:#064b20}.thali-price{white-space:nowrap;background:#0a5626;color:#fff4cf;border:1px solid #e6bd48;border-radius:20px;padding:5px 10px;font-weight:900;font-size:16px}.thali-desc{margin-top:6px;color:#493b25;font-size:14px;line-height:1.45;font-weight:600}
 .feature{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
 .photo{border-radius:15px;overflow:hidden;border:2px solid var(--gold);background:#fff}
 .photo img{display:block;width:100%;height:100%;max-height:330px;object-fit:cover}
@@ -49,13 +51,16 @@ footer{background:#073d1b;color:#fff;text-align:center;padding:24px 14px;border-
 footer strong{display:block;font:900 27px Georgia,serif;margin-bottom:8px}
 footer a{color:#ffdf69;text-decoration:none}
 @media(max-width:650px){
- .hero{min-height:255px;padding:20px 10px 18px;background-position:center 33%}
+ .hero{min-height:360px;padding:20px 10px 18px;background-position:center 33%}
+ .hero-inner{padding:20px 12px;margin:12px}
  .brand{font-size:clamp(39px,12vw,58px)}
  .wrap{padding:15px 9px 25px}
  .cards{grid-template-columns:1fr;gap:11px}
  .group-title{margin:25px 0 11px}
  .card{border-radius:13px}
- .card h3{padding:11px 10px;font-size:19px}
+ .card h3{padding:9px 10px;font-size:18px}
+ .card h3 img{width:46px;height:46px}
+ .thali-name{font-size:16px}.thali-desc{font-size:13px}
  .items{padding:5px 10px 8px}
  .item{gap:6px;padding:7px 0}
  .name{font-size:clamp(12px,3.45vw,14px)}
@@ -81,10 +86,7 @@ footer a{color:#ffdf69;text-decoration:none}
 <main class="wrap">
  <div class="intro"><h1>OUR MENU</h1><p>Freshly Prepared • 100% Pure Vegetarian • Family Restaurant</p></div>
  <div id="menu"></div>
- <section class="feature" aria-label="Restaurant menu photos">
-  <div class="photo"><img src="assets/menu-paneer-rice.png" alt="Shiv Sagar paneer, rice and Chinese menu artwork"></div>\n  <div class="photo"><img src="assets/menu-thali-maincourse.png" alt="Shiv Sagar thali, breads and main course menu artwork"></div>
-  <div class="photo"><img src="assets/menu-beverages-snacks.png" alt="Shiv Sagar beverages, breakfast and snacks menu artwork"></div>
- </section>
+
  <section class="notice">
   <h2>Important Notes</h2>
   <ul>
@@ -127,8 +129,48 @@ groups.forEach(([group, cats], idx) => {
     const card = document.createElement('article');
     card.className = 'card';
     const h = document.createElement('h3');
-    h.textContent = cat;
+    const thumbMap = {
+      'Paneer Delight (Cheese Cottage)':'paneer.jpg','Dal Handi':'dal.jpg','Jain Food':'mixed-veg.jpg',
+      'Chawal Ki Khushbu (Basmati Rice)':'biryani.jpg','China Town':'noodles.jpg','Noodles':'noodles.jpg',
+      'Shiv Sagar Combo (Basmati Rice)':'thali.jpg','Dessert':'beverages.jpg','Salad':'salad.jpg',
+      'Pappadam (Papad)':'south-indian.jpg','Dahi (Yogurt)':'salad.jpg','Steaming Soup':'dal.jpg',
+      'Thali':'thali.jpg','Bread':'south-indian.jpg','Tandoor (Veg) – 30 Min. Preparation':'paneer.jpg',
+      'Main Course':'mixed-veg.jpg','Hot Beverages':'beverages.jpg','Cold Beverages':'beverages.jpg',
+      'Milkshakes / Lassi':'beverages.jpg','Fresh Juices':'beverages.jpg','Sandwiches':'south-indian.jpg',
+      'Indian Breakfast':'south-indian.jpg','Mumbai Special':'thali.jpg','South Indian (With Sambar & Chutney)':'south-indian.jpg',
+      'Snacks / Short Bites':'noodles.jpg','Chinese Starter':'noodles.jpg'
+    };
+    const thumb = document.createElement('img');
+    thumb.src = 'assets/' + (thumbMap[cat] || 'mixed-veg.jpg');
+    thumb.alt = '';
+    const title = document.createElement('span');
+    title.textContent = cat;
+    h.append(thumb,title);
     card.appendChild(h);
+    if (cat === 'Thali') {
+      const thalis = [
+        ['Veg. Thali',229,'1 Dal, 2 Veg, 2 Tandoori Roti, 1 Raita, Rice, Salad, Papad, Pickle, Sweet.','Extra Dal, Veg & Rice Rs. 30 Each'],
+        ['Dal Khichdi',229,'Khichdi, Curd / Kadhi, Papad, Salad, Pickle.',''],
+        ['Special Thali',399,'Kadai Panner, Mix Veg Dry, Dal Fry, Raita, Jeera Rice, 3 Tandoori Butter Roti, Buttermilk, Papad, Sweet, Salad, Pickle.',''],
+        ['Dal Bati Churma',449,'2 Bati, Ghee, Sweet Churma, Dal Tadka, Chutney, Papad, Salad.','']
+      ];
+      const thaliList = document.createElement('div');
+      thaliList.className = 'thali-list';
+      thalis.forEach(([name,price,desc,extra]) => {
+        const item = document.createElement('div'); item.className = 'thali-item';
+        const top = document.createElement('div'); top.className = 'thali-top';
+        const nm = document.createElement('div'); nm.className = 'thali-name'; nm.textContent = name;
+        const pr = document.createElement('div'); pr.className = 'thali-price'; pr.textContent = '₹' + price;
+        top.append(nm,pr);
+        const description = document.createElement('div'); description.className = 'thali-desc'; description.textContent = desc;
+        item.append(top,description);
+        if (extra) { const ex = document.createElement('div'); ex.className='thali-desc'; ex.style.color='#8b2418'; ex.style.fontWeight='800'; ex.textContent=extra; item.appendChild(ex); }
+        thaliList.appendChild(item);
+      });
+      card.appendChild(thaliList);
+      cards.appendChild(card);
+      return;
+    }
     const items = document.createElement('div');
     items.className = 'items';
     (menu[cat] || []).forEach(([name, price]) => {
@@ -149,12 +191,6 @@ groups.forEach(([group, cats], idx) => {
       items.appendChild(row);
     });
     card.appendChild(items);
-    if (cat === 'Thali') {
-      const note = document.createElement('div');
-      note.className = 'note';
-      note.innerHTML = '<b>Veg. Thali:</b> 1 Dal, 2 Veg, 2 Tandoori Roti, 1 Raita, Rice, Salad, Papad, Pickle, Sweet.<br><b>Dal Khichdi:</b> Khichdi, Curd / Kadhi, Papad, Salad, Pickle.<br><b>Special Thali:</b> Kadai Paneer, Mix Veg Dry, Dal Fry, Raita, Jeera Rice, 3 Tandoori Butter Roti, Buttermilk, Papad, Sweet, Salad, Pickle.<br><b>Dal Bati Churma:</b> 2 Bati, Ghee, Sweet Churma, Dal Tadka, Chutney, Papad, Salad.';
-      card.appendChild(note);
-    }
     cards.appendChild(card);
   });
   section.appendChild(cards);
