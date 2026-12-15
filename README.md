@@ -26,6 +26,3 @@ Latest update: Menu item names, prices, Thali descriptions, and notes have been 
 - Add the restaurant's Instagram and Facebook profile URLs to the footer once supplied.
 
 Instagram and Facebook currently use the default platform homepages. Replace these URLs with the restaurant's profile/page URLs when available.
-
-
-Category photos have been replaced with vegetarian food and beverage images matched to each menu category.
