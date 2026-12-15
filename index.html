@@ -27,7 +27,7 @@ body{margin:0;background:#f5f0df;color:var(--ink);font-family:Arial,Helvetica,sa
 .wrap{max-width:1200px;margin:auto;padding:22px 14px 34px}.intro{text-align:center;margin:4px auto 22px}.intro h1{font:900 clamp(28px,5vw,44px)/1 Georgia,serif;color:var(--red);margin:0 0 8px;text-shadow:1px 1px #fff}.intro p{margin:0;font-weight:700;color:#31513a;font-size:15px;text-transform:capitalize}
 .group-title{display:flex;align-items:center;gap:12px;margin:30px 0 14px;color:var(--green);font:900 clamp(21px,3.7vw,30px)/1.1 Georgia,serif;text-transform:capitalize;text-align:center;justify-content:center}.group-title:before,.group-title:after{content:"";height:2px;background:linear-gradient(90deg,transparent,var(--gold));flex:1}.group-title:after{transform:scaleX(-1)}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{position:relative;background:linear-gradient(145deg,#fffdf6,#fff1cf);border:2px solid #c9962e;border-radius:17px;overflow:hidden;box-shadow:0 4px 12px #533a121c;min-width:0}.card h3{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;margin:0;background:linear-gradient(100deg,#032b13,#0b6429,#032b13);color:#fff;border-bottom:3px solid var(--gold);padding:0 0 12px;text-align:center;font:900 clamp(17px,2.5vw,23px)/1.15 Georgia,serif;text-transform:capitalize}.card h3 img{display:block;width:100%;height:clamp(145px,17vw,205px);object-fit:cover;object-position:center;border:0;border-bottom:3px solid var(--gold);border-radius:0;box-shadow:none;flex:0 0 auto}.card h3 span{display:block;width:100%;padding:12px 10px 0;text-align:center}
-.items{padding:7px 12px 10px}.item{display:flex;align-items:baseline;justify-content:space-between;gap:8px;white-space:nowrap;border-bottom:1px dotted #a99b79;padding:8px 0;min-width:0}.item:last-child{border-bottom:0}.name::-webkit-scrollbar{display:none}.name{text-transform:capitalize;font-size:clamp(15px,1.7vw,19px);font-weight:700;line-height:1.12;white-space:nowrap;overflow-x:auto;text-overflow:clip;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}.price{flex:0 0 auto;font-size:clamp(15px,1.7vw,20px);font-weight:900;color:#111;white-space:nowrap}.price:before{content:"₹"}
+.items{padding:7px 12px 10px}.item{display:flex;align-items:baseline;justify-content:space-between;gap:8px;white-space:nowrap;border-bottom:1px dotted #a99b79;padding:8px 0;min-width:0}.item:last-child{border-bottom:0}.name::-webkit-scrollbar{display:none}.name{text-transform:capitalize;font-size:clamp(15px,1.7vw,19px);font-weight:700;line-height:1.12;white-space:nowrap;overflow-x:auto;text-overflow:clip;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}.price{flex:0 0 auto;font-size:clamp(15px,1.7vw,20px);font-weight:900;color:#111;white-space:nowrap}.price:before{content:none}
 .note{padding:0 12px 11px;color:#68451a;font-size:14px;font-weight:700;line-height:1.35;text-transform:capitalize}.thali-list{padding:10px 12px 13px;display:grid;gap:10px}.thali-item{background:linear-gradient(110deg,#fffdf7,#fff0cc);border:1px solid #d8ac4c;border-left:5px solid #0a5a27;border-radius:12px;padding:11px 12px;box-shadow:0 3px 8px #54370e12}.thali-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.thali-name{font:900 18px Georgia,serif;color:#064b20;text-transform:capitalize}.thali-price{white-space:nowrap;background:#0a5626;color:#fff4cf;border:1px solid #e6bd48;border-radius:20px;padding:6px 11px;font-weight:900;font-size:17px}.thali-desc{margin-top:6px;color:#493b25;font-size:15px;line-height:1.45;font-weight:600;text-transform:capitalize}
 .notice{margin-top:28px;background:linear-gradient(135deg,#064b20,#087133);border:3px solid var(--gold);border-radius:18px;padding:18px;color:#fff}.notice h2{margin:0 0 10px;color:#ffdf69;font:900 25px Georgia,serif;text-transform:capitalize}.notice ul{margin:0;padding-left:20px;font-size:16px;font-weight:700;line-height:1.65;text-transform:capitalize}footer{background:#073d1b;color:#fff;text-align:center;padding:24px 14px;border-top:4px solid var(--gold);font-weight:700}footer strong{display:block;font:900 27px Georgia,serif;margin-bottom:8px}footer a{color:#ffdf69;text-decoration:none}
 .footer-contact{display:flex;flex-direction:column;align-items:center;gap:7px;margin-top:10px;font-size:16px;line-height:1.4}
@@ -208,11 +208,11 @@ groups.forEach(([group, cats], idx) => {
       n.title = name;
       const p = document.createElement('span');
       p.className = 'price';
-      p.textContent = String(price);
-      if (typeof price === 'string' && price.includes('/')) p.textContent = price;
-      else p.textContent = String(price);
-      if (typeof price === 'string' && price.includes('/')) p.style.setProperty('--no-rupee','1');
-      if (typeof price === 'string' && price.includes('/')) p.textContent = '₹' + price;
+      const formatPrice = value => String(value)
+        .split('/')
+        .map(amount => '₹' + amount.replace(/₹/g, '').trim())
+        .join(' / ');
+      p.textContent = formatPrice(price);
       row.append(n,p);
       items.appendChild(row);
     });
