@@ -35,7 +35,21 @@ body{margin:0;background:#f5f0df;color:var(--ink);font-family:Arial,Helvetica,sa
 @media(max-width:650px){.hero{padding:17px 12px 22px}.hero:before{inset:7px;border-radius:18px}.hero-food{height:245px;border-radius:15px;margin-bottom:18px}.brand{font-size:clamp(43px,12vw,62px);letter-spacing:-1px}.pure{font-size:16px;padding:7px 17px}.sub{font-size:23px}.tagline{font-size:13px;line-height:1.5}.hero-contact{gap:7px;margin-top:14px;font-size:16px}.hero-contact .contact-row{min-width:0;width:100%;gap:7px}.hero-contact a.phone-link{min-width:0;width:min(100%,300px);padding:8px 12px}.hero-contact .wa-link{width:40px;height:40px;flex-basis:40px}.wrap{padding:15px 9px 25px}.cards{grid-template-columns:1fr;gap:11px}.group-title{margin:25px 0 11px;font-size:21px;gap:7px}.card{border-radius:13px}.card h3{padding:0 0 10px;font-size:19px}.card h3 img{width:100%;height:165px}.card h3 span{padding:11px 10px 0}.thali-name{font-size:17px}.thali-desc{font-size:15px}.items{padding:5px 10px 8px}.item{gap:7px;padding:8px 0}.name{font-size:clamp(14px,3.9vw,16px)}.price{font-size:clamp(14px,3.9vw,16px)}.intro p{font-size:15px}}
 @media(min-width:651px) and (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-.category-image, .category-photo, .menu-category img { border:0 !important; outline:0 !important; box-shadow:none; background:transparent; object-fit:cover; display:block; }
+/* All menu category photos use a consistent 3:2 landscape frame */
+.card h3 img, .category-image, .category-photo, .menu-category img {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:3 / 2;
+  object-fit:cover;
+  object-position:center;
+  border:0 !important;
+  outline:0 !important;
+  box-shadow:none !important;
+  background:transparent;
+  margin:0;
+  padding:0;
+}
 </style>
 </head>
 <body>
