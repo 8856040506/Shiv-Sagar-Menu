@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#064b20">
+<meta name="description" content="Shiv Sagar Pure Veg Family Restaurant online menu. Explore Indian, Chinese, South Indian, Thali and Jain food.">
+<title>Shiv Sagar | Pure Veg Family Restaurant Menu</title>
+<style>
+:root{--green:#075222;--green2:#0b6b2d;--red:#8f1716;--gold:#e8b52f;--cream:#fff8e8;--ink:#142116}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f5f0df;color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+.hero{position:relative;min-height:320px;background:linear-gradient(180deg,rgba(0,30,10,.12),rgba(0,25,8,.72)),url('assets/cover.png') center 37%/cover no-repeat;display:flex;align-items:end;justify-content:center;text-align:center;padding:26px 16px 24px}
+.hero-inner{width:min(100%,900px);color:#fff;text-shadow:0 2px 5px #000}
+.brand{font-family:Georgia,serif;font-size:clamp(40px,8vw,76px);line-height:.95;font-weight:900;letter-spacing:-2px;color:#fff;text-shadow:2px 3px 0 #064b20,0 4px 12px #000}
+.pure{display:inline-block;margin:12px 0 7px;background:var(--green);border:2px solid var(--gold);border-radius:30px;padding:7px 19px;font-size:clamp(15px,2.6vw,22px);font-weight:900;letter-spacing:1px}
+.sub{font-family:Georgia,serif;font-size:clamp(18px,3vw,27px);font-weight:bold;color:#fff4d4}
+.tagline{margin-top:10px;font-size:clamp(13px,2.3vw,18px);font-weight:800;letter-spacing:.4px}
+.hero-contact{margin-top:14px;font-size:clamp(14px,2.5vw,19px);font-weight:800}
+.topbar{position:sticky;top:0;z-index:20;background:#064b20;border-bottom:3px solid var(--gold);box-shadow:0 3px 10px #0002}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:10px 12px;max-width:1200px;margin:auto;scrollbar-width:thin}
+.nav a{white-space:nowrap;color:#fff;text-decoration:none;font-weight:800;font-size:14px;border:1px solid #d9b64e;border-radius:22px;padding:8px 13px}
+.nav a:active,.nav a:hover{background:#f2c54c;color:#153b1d}
+.wrap{max-width:1200px;margin:auto;padding:22px 14px 34px}
+.intro{text-align:center;margin:4px auto 22px}
+.intro h1{font:900 clamp(28px,5vw,44px)/1 Georgia,serif;color:var(--red);margin:0 0 8px;text-shadow:1px 1px #fff}
+.intro p{margin:0;font-weight:700;color:#31513a;font-size:15px}
+.group-title{display:flex;align-items:center;gap:12px;margin:30px 0 14px;color:var(--green);font:900 clamp(21px,3.7vw,30px)/1.1 Georgia,serif;text-transform:uppercase}
+.group-title:before,.group-title:after{content:"";height:2px;background:linear-gradient(90deg,transparent,var(--gold));flex:1}
+.group-title:after{transform:scaleX(-1)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:linear-gradient(145deg,#fffdf6,#fff4d9);border:2px solid #d99c20;border-radius:17px;overflow:hidden;box-shadow:0 4px 12px #533a121c;min-width:0}
+.card h3{margin:0;background:linear-gradient(90deg,#06451c,#0b7130,#06451c);color:#fff;border-bottom:3px solid var(--gold);padding:12px 13px;text-align:center;font:900 clamp(16px,2.4vw,22px)/1.1 Georgia,serif;text-transform:uppercase}
+.items{padding:7px 12px 10px}
+.item{display:flex;align-items:baseline;justify-content:space-between;gap:8px;white-space:nowrap;border-bottom:1px dotted #a99b79;padding:7px 0;min-width:0}
+.item:last-child{border-bottom:0}
+.name::-webkit-scrollbar{display:none}\n.name{font-size:clamp(13px,1.55vw,17px);font-weight:700;line-height:1.12;white-space:nowrap;overflow-x:auto;text-overflow:clip;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.price{flex:0 0 auto;font-size:clamp(13px,1.6vw,18px);font-weight:900;color:#111;white-space:nowrap}
+.price:before{content:"₹"}
+.note{padding:0 12px 11px;color:#68451a;font-size:13px;font-weight:700;line-height:1.35}
+.feature{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.photo{border-radius:15px;overflow:hidden;border:2px solid var(--gold);background:#fff}
+.photo img{display:block;width:100%;height:100%;max-height:330px;object-fit:cover}
+.notice{margin-top:28px;background:linear-gradient(135deg,#064b20,#087133);border:3px solid var(--gold);border-radius:18px;padding:18px;color:#fff}
+.notice h2{margin:0 0 10px;color:#ffdf69;font:900 25px Georgia,serif}
+.notice ul{margin:0;padding-left:20px;font-size:15px;font-weight:700;line-height:1.65}
+footer{background:#073d1b;color:#fff;text-align:center;padding:24px 14px;border-top:4px solid var(--gold);font-weight:700}
+footer strong{display:block;font:900 27px Georgia,serif;margin-bottom:8px}
+footer a{color:#ffdf69;text-decoration:none}
+@media(max-width:650px){
+ .hero{min-height:255px;padding:20px 10px 18px;background-position:center 33%}
+ .brand{font-size:clamp(39px,12vw,58px)}
+ .wrap{padding:15px 9px 25px}
+ .cards{grid-template-columns:1fr;gap:11px}
+ .group-title{margin:25px 0 11px}
+ .card{border-radius:13px}
+ .card h3{padding:11px 10px;font-size:19px}
+ .items{padding:5px 10px 8px}
+ .item{gap:6px;padding:7px 0}
+ .name{font-size:clamp(12px,3.45vw,14px)}
+ .price{font-size:clamp(12px,3.5vw,15px)}
+ .feature{grid-template-columns:1fr}
+ .photo img{max-height:250px}
+ .intro p{font-size:14px}
+}
+@media(min-width:651px) and (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="brand">SHIV SAGAR</div>
+  <div class="pure">✦ 100% PURE VEG. ✦</div>
+  <div class="sub">FAMILY RESTAURANT</div>
+  <div class="tagline">INDIAN • CHINESE • SOUTH INDIAN • THALI • JAIN FOOD</div>
+  <div class="hero-contact">☎ +91 7755985773 &nbsp;|&nbsp; +91 9024434499</div>
+ </div>
+</header>
+<div class="topbar"><nav class="nav" id="nav"></nav></div>
+<main class="wrap">
+ <div class="intro"><h1>OUR MENU</h1><p>Freshly Prepared • 100% Pure Vegetarian • Family Restaurant</p></div>
+ <div id="menu"></div>
+ <section class="feature" aria-label="Restaurant menu photos">
+  <div class="photo"><img src="assets/menu-paneer-rice.png" alt="Shiv Sagar paneer, rice and Chinese menu artwork"></div>\n  <div class="photo"><img src="assets/menu-thali-maincourse.png" alt="Shiv Sagar thali, breads and main course menu artwork"></div>
+  <div class="photo"><img src="assets/menu-beverages-snacks.png" alt="Shiv Sagar beverages, breakfast and snacks menu artwork"></div>
+ </section>
+ <section class="notice">
+  <h2>Important Notes</h2>
+  <ul>
+   <li>GST extra as applicable.</li>
+   <li>Orders once placed cannot be cancelled or changed.</li>
+   <li>Please allow 20 to 30 minutes for food preparation.</li>
+   <li>Takeaway service is available. Parcel container charges extra.</li>
+   <li>Beverage items are not sold on MRP.</li>
+   <li>Stuffed paratha is served with curd and pickle.</li>
+   <li>Extra dal, vegetables and rice: ₹30 each. Extra sambar / chutney: ₹24.</li>
+  </ul>
+ </section>
+</main>
+<footer>
+ <strong>SHIV SAGAR</strong>
+ 100% PURE VEG. FAMILY RESTAURANT<br>
+ Contact: <a href="tel:+917755985773">+91 7755985773</a> &nbsp;|&nbsp;
+ <a href="tel:+919024434499">+91 9024434499</a>
+</footer>
+<script>
+const menu = {"Paneer Delight (Cheese Cottage)": [["Palak Paneer (Spinach)", 269], ["Paneer Mutter", 269], ["Paneer Methi Malai (Sweet)", 279], ["Chole Paneer", 289], ["Paneer Achari", 299], ["Paneer Do Payza", 299], ["Kadai Paneer", 309], ["Paneer Amritsari", 309], ["Paneer Kolhapuri", 329], ["Shahi Paneer (Sweet)", 339], ["Paneer Butter Masala", 339], ["Paneer Tikka Masala (Gravy)", 339], ["Paneer Handi", 339], ["Paneer Makhanwala (Sweet)", 349], ["Babycorn Masala Paneer", 349], ["Paneer Bhurji (Dry)", 349], ["Paneer Jawalamukhi", 349], ["Cheese Butter Masala", 359], ["Paneer Kaju Masala", 359]], "Dal Handi": [["Dal Fry", 219], ["Dal Tadka", 239], ["Dal Kolhapuri", 249], ["Dal Makhani (Black Dal)", 269], ["Rajma Masala", 279], ["Kadhi", 269], ["Kadhi Pakoda", 289]], "Jain Food": [["Dal Fry", 239], ["Dal Tadka", 259], ["Bhindi Masala", 279], ["Green Peas Masala", 269], ["Chana Masala", 279], ["Veg Kolhapuri", 279], ["Veg Kadai", 289], ["Kaju Masala", 329], ["Palak Paneer", 299], ["Paneer Butter Masala", 339], ["Paneer Bhurji", 359]], "Chawal Ki Khushbu (Basmati Rice)": [["Steamed Rice", 129], ["Jeera Rice", 149], ["Peas Pulao", 189], ["Curd Rice", 189], ["Veg. Pulao", 199], ["Masala Rice", 299], ["Veg. Biryani", 229], ["Kashmiri Pulao (Sweet)", 239], ["Veg. Hyderabadi Biryani", 249], ["Paneer Biryani", 269], ["Shiv Sagar Special Biryani", 299]], "China Town": [["Veg Fried Rice", 239], ["Mushroom Fried Rice", 259], ["Paneer Fried Rice", 269], ["Veg. Schezwan Fried Rice", 279], ["Schezwan Mushroom Fried Rice", 299], ["Tripple Schezwan Fried Rice", 299]], "Noodles": [["Maggi (Plain / Veg / Masala)", 139], ["Veg. Chowmen/Noodles", 239], ["Hakka Noodles", 239], ["Mushroom Noodles", 259], ["Veg. Schezwan Noodles", 279], ["Schezwan Mushroom Noodles", 299], ["Tripple Schezwan Noodles", 299]], "Shiv Sagar Combo (Basmati Rice)": [["Dal Chawal", 239], ["Chole Chawal", 249], ["Kadhi Chawal", 269], ["Rajma Chawal", 279], ["Extra Curry", 89]], "Dessert": [["Gulab Jamun (2 pcs)", 89]], "Salad": [["Onion Salad", 79], ["Green Chilli Fry (10 pcs)", 79], ["Cucumber Salad", 89], ["Green Salad", 99], ["Mix Fruit Salad", 149]], "Pappadam (Papad)": [["Roasted Papad (1pcs)", 29], ["Fried Papad (1pcs)", 39], ["Masala Papad (1pcs)", 49]], "Dahi (Yogurt)": [["Plain Curd", 79], ["Tadka Curd", 119], ["Boondi Raita", 129], ["Onion Raita", 129], ["Mix Veg. Raita", 139], ["Pineapple Raita (Sweet)", 169], ["Mix Fruit Raita (Sweet)", 179]], "Steaming Soup": [["Cream Of Tomato Soup", 139], ["Mix Veg. Soup", 149], ["Palak Soup", 149], ["Veg. Hot 'n' Sour Soup", 149], ["Veg. Manchow Soup", 149]], "Thali": [["Veg. Thali", 229], ["Dal Khichdi", 229], ["Special Thali", 399], ["Dal Bati Churma", 449]], "Bread": [["Tandoori Roti Plain / Butter", "20 / 30"], ["Tawa Chapati Plain / Butter", "20 / 30"], ["Plain Paratha", 69], ["Naan Plain / Butter", "69 / 79"], ["Kulcha Plain / Butter", "69 / 79"], ["Missi Roti", 79], ["Lachha Paratha", 79], ["Cheese / Garlic Naan", 99], ["Stuff / Onion Kulcha", 129], ["Cheese Garlic Naan", 149], ["Stuff Naan", 149]], "Tandoor (Veg) – 30 Min. Preparation": [["Baby Corn Tikka", 269], ["Mushroom Tandoori", 299], ["Paneer Tikka (8 pc)", 349]], "Main Course": [["Aloo Jeera (Dry)", 229], ["Aloo Methi (Dry)", 229], ["Lashuni Chutney (Garlic)", 239], ["Aloo Mutter", 239], ["Aloo Chole", 239], ["Aloo Palak", 249], ["Aloo Gobi (Dry / Gravy)", 259], ["Green Peas Masala", 259], ["Mushroom Mutter Curry", 269], ["Mushroom Masala", 269], ["Methi Mutter Malai (Sweet)", 269], ["Sev Tomato", 259], ["Chana Masala", 259], ["Bhindi Masala (Dry)", 269], ["Gobi Masala Gravy / Dry", 269], ["Veg. Kadai", 279], ["Veg. Kolhapuri", 279], ["Veg. Jaipuri", 279], ["Mix Veg. Masala Gravy", 279], ["Mix Veg. Masala Dry", 289], ["Veg. Hyderabadi", 289], ["Dum Aloo Kashmiri (Sweet)", 289], ["Dum Aloo Banarasi", 289], ["Veg. Kofta", 309], ["Veg. Makhanwala (Sweet)", 309], ["Kaju Mutter", 329], ["Kaju Masala", 329], ["Malai Kofta", 329], ["Veg. Handi", 329], ["Babycorn Mushroom Kadai", 329], ["Veg. Navratna Kurma (Sweet)", 329]], "Hot Beverages": [["Tea Cup", 31], ["Black/Lemon Tea", 39], ["Milk Coffee", 49], ["Milk Glass", 59], ["Bournvita (Hot/Cold)", 119]], "Cold Beverages": [["Mineral Water 1 Ltr", 30], ["Cold Drinks 200ml / 300ml", 30], ["Cold Drinks 600ml", 50], ["Fresh Lime Water (Sweet / Salted)", 59], ["Fresh Lime Soda (Sweet / Salted)", 89]], "Milkshakes / Lassi": [["Buttermilk (Chhach)", 49], ["Lassi - Sweet / Salted", 119], ["Cold Coffee", 129], ["Banana Lassi", 149], ["Banana Milkshake", 149], ["Chocolate Milk Shake", 139]], "Fresh Juices": [["Orange", 139], ["Pineapple", 139], ["Watermelon", 139], ["Ganga Jamuna", 149], ["Mix Fruit Juice", 159]], "Sandwiches": [["Bread Butter", 59], ["Bread Butter Jam", 79], ["Veg. Sandwich", 119], ["Masala Sandwich", 139], ["Grilled Veg Sandwich", 139], ["Veg. Cheese Sandwich", 149], ["Grilled Veg Cheese Sandwich", 159]], "Indian Breakfast": [["Aloo Paratha", 119], ["Onion Paratha", 129], ["Gobi Paratha", 139], ["Aloo Onion Paratha", 149], ["Paneer Paratha", 159], ["Cheese Paratha", 169], ["Mix Paratha", 169], ["Cheese Garlic Paratha", 189]], "Mumbai Special": [["Mumbai Poha", 119], ["Pav Bhaji", 139], ["Cheese Pav Bhaji", 159], ["Pav Bhaji Jain", 159], ["Puri Bhaji (3pcs)", 129], ["Chole Bhature (2pcs)", 169], ["Extra Pav / Puri", 34], ["Extra Bhature", 69], ["Extra Curd / Bhaji / Chole", "39 / 69"]], "South Indian (With Sambar & Chutney)": [["Idli Sambar (2pc)", 89], ["Vada Sambar (2pc)", 109], ["Plain Dosa", 99], ["Plain Uttapa", 109], ["Masala Dosa", 129], ["Onion Tomato Uttapa", 149], ["Cheese / Paneer / Onion Dosa", 149], ["Mysore Masala Dosa", 169], ["Mix Veg Uttapa", 169], ["Paper Plain Dosa", 149], ["Paper Masala Dosa", 179], ["Extra Sambar / Chutney", 24]], "Snacks / Short Bites": [["Onion Pakoda", 139], ["Aloo Pakoda", 139], ["Bread Pakoda", 149], ["Peanut Masala", 169], ["Onion Bhajiya", 159], ["Veg Pakoda", 169], ["Finger Chips / French Fries", 149], ["Paneer Pakoda (6pcs)", 169], ["Cheese Pakoda (6pcs)", 179]], "Chinese Starter": [["Gobi Manchurian (Dry / Gravy)", 249], ["Veg Manchurian (Dry / Gravy)", 249], ["Chilli Potato (Dry / Gravy)", 249], ["Babycorn Manchurian (Dry / Gravy)", 269], ["Crispy Babycorn (Dry / Gravy)", 269], ["Mushroom Chilli (Dry / Gravy)", 279], ["Veg. Crispy", 289], ["Chilli Paneer (Dry / Gravy)", 299], ["Paneer Manchurian (Dry / Gravy)", 299], ["Chinese Bhel", 299]]};
+const groups = [["Paneer & Indian Curries", ["Paneer Delight (Cheese Cottage)", "Dal Handi", "Jain Food", "Main Course"]], ["Rice, Chinese & Combos", ["Chawal Ki Khushbu (Basmati Rice)", "China Town", "Noodles", "Shiv Sagar Combo (Basmati Rice)", "Chinese Starter"]], ["Thali, Breads & Tandoor", ["Thali", "Bread", "Tandoor (Veg) – 30 Min. Preparation"]], ["Salads, Sides & Soups", ["Salad", "Pappadam (Papad)", "Dahi (Yogurt)", "Steaming Soup", "Dessert"]], ["Beverages", ["Hot Beverages", "Cold Beverages", "Milkshakes / Lassi", "Fresh Juices"]], ["Breakfast & Snacks", ["Sandwiches", "Indian Breakfast", "Mumbai Special", "South Indian (With Sambar & Chutney)", "Snacks / Short Bites"]]];
+const menuRoot = document.getElementById('menu');
+const nav = document.getElementById('nav');
+groups.forEach(([group, cats], idx) => {
+  const id = 'section-' + idx;
+  const link = document.createElement('a');
+  link.href = '#' + id;
+  link.textContent = group;
+  nav.appendChild(link);
+  const section = document.createElement('section');
+  section.id = id;
+  const heading = document.createElement('h2');
+  heading.className = 'group-title';
+  heading.textContent = group;
+  section.appendChild(heading);
+  const cards = document.createElement('div');
+  cards.className = 'cards';
+  cats.forEach(cat => {
+    const card = document.createElement('article');
+    card.className = 'card';
+    const h = document.createElement('h3');
+    h.textContent = cat;
+    card.appendChild(h);
+    const items = document.createElement('div');
+    items.className = 'items';
+    (menu[cat] || []).forEach(([name, price]) => {
+      const row = document.createElement('div');
+      row.className = 'item';
+      const n = document.createElement('span');
+      n.className = 'name';
+      n.textContent = name;
+      n.title = name;
+      const p = document.createElement('span');
+      p.className = 'price';
+      p.textContent = String(price);
+      if (typeof price === 'string' && price.includes('/')) p.textContent = price;
+      else p.textContent = String(price);
+      if (typeof price === 'string' && price.includes('/')) p.style.setProperty('--no-rupee','1');
+      if (typeof price === 'string' && price.includes('/')) p.textContent = '₹' + price;
+      row.append(n,p);
+      items.appendChild(row);
+    });
+    card.appendChild(items);
+    if (cat === 'Thali') {
+      const note = document.createElement('div');
+      note.className = 'note';
+      note.innerHTML = '<b>Veg. Thali:</b> 1 Dal, 2 Veg, 2 Tandoori Roti, 1 Raita, Rice, Salad, Papad, Pickle, Sweet.<br><b>Dal Khichdi:</b> Khichdi, Curd / Kadhi, Papad, Salad, Pickle.<br><b>Special Thali:</b> Kadai Paneer, Mix Veg Dry, Dal Fry, Raita, Jeera Rice, 3 Tandoori Butter Roti, Buttermilk, Papad, Sweet, Salad, Pickle.<br><b>Dal Bati Churma:</b> 2 Bati, Ghee, Sweet Churma, Dal Tadka, Chutney, Papad, Salad.';
+      card.appendChild(note);
+    }
+    cards.appendChild(card);
+  });
+  section.appendChild(cards);
+  menuRoot.appendChild(section);
+});
+</script>
+</body>
+</html>
